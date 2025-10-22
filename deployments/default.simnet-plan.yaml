@@ -68,4 +68,9 @@ plan:
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
             path: contracts/api-key-registry.clar
             clarity-version: 3
+        - emulated-contract-publish:
+            contract-name: usage-tracker
+            emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            path: contracts/usage-tracker.clar
+            clarity-version: 3
       epoch: "3.2"

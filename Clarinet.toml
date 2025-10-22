@@ -8,6 +8,11 @@ requirements = []
 [contracts.api-key-registry]
 path = 'contracts/api-key-registry.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.usage-tracker]
+path = 'contracts/usage-tracker.clar'
+clarity_version = 3
 epoch = 'latest'
 [repl.analysis]
 passes = ['check_checker']

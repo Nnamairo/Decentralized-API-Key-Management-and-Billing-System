@@ -10,10 +10,15 @@ path = 'contracts/api-key-registry.clar'
 clarity_version = 3
 epoch = '3.2'
 
+[contracts.billing-engine]
+path = 'contracts/billing-engine.clar'
+clarity_version = 3
+epoch = 'latest'
+
 [contracts.usage-tracker]
 path = 'contracts/usage-tracker.clar'
 clarity_version = 3
-epoch = 'latest'
+epoch = '3.2'
 [repl.analysis]
 passes = ['check_checker']
 

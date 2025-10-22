@@ -74,6 +74,11 @@ plan:
             path: contracts/billing-engine.clar
             clarity-version: 3
         - emulated-contract-publish:
+            contract-name: payment-processor
+            emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            path: contracts/payment-processor.clar
+            clarity-version: 3
+        - emulated-contract-publish:
             contract-name: usage-tracker
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
             path: contracts/usage-tracker.clar
